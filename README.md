@@ -1,6 +1,6 @@
 # Brain MRI reconstruction with a variational autoencoder
 
-**Could the parts of a brain MRI that an autoencoder reconstructs poorly help locate a tumour?** This Ontario Tech machine-learning course project tested that idea by training a model to reconstruct 240 × 240 grayscale images and plotting the differences. The original run recorded reconstruction losses and visual examples. How closely those differences follow tumour boundaries remains an open question.
+**Could the parts of a brain MRI that an autoencoder reconstructs poorly help locate a tumour?** This Ontario Tech machine-learning course project tested that idea by training a model to reconstruct 240 × 240 grayscale images and plotting the differences. The original run recorded reconstruction losses and visual examples. A December 2026 follow-up compares the idea with expert outlines on a separate MRI collection.
 
 Ontario Tech University, CSCI 4050U Machine Learning, Winter 2021. Archived by Mathieu Alexander Alvarez-Grekoff.
 
@@ -20,6 +20,17 @@ The first model compressed each MRI to two latent coordinates through a 512-unit
 Both objectives include a KL term. The first run reserved 1,129 images for testing and used 10% of the remaining 2,633 for validation. The second used its entire 624-image holdout for validation. Each row has its own objective scale. The archived test output reads **892.4172**; an old prose estimate next to that cell disagrees with the executed output.
 
 These experiments used image-level labels and random image splits. Patient independence was unverified. The class notebook reported no tumour-boundary measurements, detection accuracy or clinically validated performance. A lower reconstruction loss can coexist with a difference map that highlights normal structures.
+
+## Follow-up against expert outlines (December 2026)
+
+In a small, separately trained model, we compared bright reconstruction differences with a simple brightness threshold on lower-grade glioma MRI scans. Each method's threshold was chosen using four validation patients. On 40 sampled slices from eight other patients, the brightness baseline had higher mean overlap with the manual FLAIR abnormality outlines.
+
+| Method | Mean patient Dice |
+| --- | ---: |
+| Reconstruction difference from the compact VAE | 0.094 |
+| Image brightness alone | 0.159 |
+
+Dice ranges from 0 (no overlap) to 1 (identical masks). The reconstruction differences missed all annotated pixels for four of the eight test patients. The result applies to this small sample and implementation. The original 2021 model weights were unavailable. This follow-up was implemented and run with OpenAI Codex in 2026. [Protocol, code, and case-level results](replication/README.md)
 
 ## Run the notebook
 

@@ -1,0 +1,128 @@
+{
+  "residual": {
+    "threshold": 0.2,
+    "mean_patient_dice": 0.09412601294412087,
+    "positive_slices": 14,
+    "cases": [
+      {
+        "patient": "TCGA_CS_4943_20000902",
+        "reference_pixels": 3216,
+        "predicted_pixels": 15366,
+        "intersection_pixels": 1651,
+        "dice": 0.17769884834786354
+      },
+      {
+        "patient": "TCGA_DU_5849_19950405",
+        "reference_pixels": 1853,
+        "predicted_pixels": 2143,
+        "intersection_pixels": 0,
+        "dice": 0.0
+      },
+      {
+        "patient": "TCGA_DU_5871_19941206",
+        "reference_pixels": 5481,
+        "predicted_pixels": 4706,
+        "intersection_pixels": 0,
+        "dice": 0.0
+      },
+      {
+        "patient": "TCGA_DU_6408_19860521",
+        "reference_pixels": 8332,
+        "predicted_pixels": 16687,
+        "intersection_pixels": 7088,
+        "dice": 0.566609376873576
+      },
+      {
+        "patient": "TCGA_DU_A5TY_19970709",
+        "reference_pixels": 831,
+        "predicted_pixels": 1803,
+        "intersection_pixels": 0,
+        "dice": 0.0
+      },
+      {
+        "patient": "TCGA_FG_7634_20000128",
+        "reference_pixels": 4682,
+        "predicted_pixels": 25234,
+        "intersection_pixels": 6,
+        "dice": 0.00040112314480545525
+      },
+      {
+        "patient": "TCGA_FG_8189_20030516",
+        "reference_pixels": 4583,
+        "predicted_pixels": 24258,
+        "intersection_pixels": 0,
+        "dice": 0.0
+      },
+      {
+        "patient": "TCGA_HT_7680_19970202",
+        "reference_pixels": 535,
+        "predicted_pixels": 9828,
+        "intersection_pixels": 43,
+        "dice": 0.008298755186721992
+      }
+    ]
+  },
+  "intensity": {
+    "threshold": 0.25,
+    "mean_patient_dice": 0.15893183065921845,
+    "positive_slices": 14,
+    "cases": [
+      {
+        "patient": "TCGA_CS_4943_20000902",
+        "reference_pixels": 3216,
+        "predicted_pixels": 55610,
+        "intersection_pixels": 3094,
+        "dice": 0.10519158195355795
+      },
+      {
+        "patient": "TCGA_DU_5849_19950405",
+        "reference_pixels": 1853,
+        "predicted_pixels": 15126,
+        "intersection_pixels": 1451,
+        "dice": 0.17091701513634489
+      },
+      {
+        "patient": "TCGA_DU_5871_19941206",
+        "reference_pixels": 5481,
+        "predicted_pixels": 25230,
+        "intersection_pixels": 4651,
+        "dice": 0.30288821594868287
+      },
+      {
+        "patient": "TCGA_DU_6408_19860521",
+        "reference_pixels": 8332,
+        "predicted_pixels": 45394,
+        "intersection_pixels": 8328,
+        "dice": 0.31001749618434277
+      },
+      {
+        "patient": "TCGA_DU_A5TY_19970709",
+        "reference_pixels": 831,
+        "predicted_pixels": 25033,
+        "intersection_pixels": 710,
+        "dice": 0.054902567274976805
+      },
+      {
+        "patient": "TCGA_FG_7634_20000128",
+        "reference_pixels": 4682,
+        "predicted_pixels": 44941,
+        "intersection_pixels": 4324,
+        "dice": 0.17427402615722548
+      },
+      {
+        "patient": "TCGA_FG_8189_20030516",
+        "reference_pixels": 4583,
+        "predicted_pixels": 36099,
+        "intersection_pixels": 2515,
+        "dice": 0.12364190551103682
+      },
+      {
+        "patient": "TCGA_HT_7680_19970202",
+        "reference_pixels": 535,
+        "predicted_pixels": 35587,
+        "intersection_pixels": 535,
+        "dice": 0.029621837107579867
+      }
+    ]
+  }
+}
