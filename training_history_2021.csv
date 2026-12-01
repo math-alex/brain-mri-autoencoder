@@ -1,0 +1,11 @@
+experiment,epoch,training_objective,validation_objective
+mixed_mse_kl,1,4464.2241,1241.4489
+mixed_mse_kl,2,1209.8003,1093.0824
+mixed_mse_kl,3,1151.6944,1048.8055
+mixed_mse_kl,4,1076.4402,1002.3629
+mixed_mse_kl,5,997.2116,880.7731
+normal_only_bce_kl,1,11817.5778,7452.1304
+normal_only_bce_kl,2,7626.7845,7118.0991
+normal_only_bce_kl,3,7195.7075,6796.3296
+normal_only_bce_kl,4,6771.1673,6765.1914
+normal_only_bce_kl,5,6847.5536,6711.8696

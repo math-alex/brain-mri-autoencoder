@@ -1,0 +1,7 @@
+tensorflow==2.15.1
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+opencv-python-headless==4.10.0.84
+matplotlib==3.9.4
+jupyterlab==4.3.8
